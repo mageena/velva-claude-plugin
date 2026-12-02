@@ -2,7 +2,7 @@
   "mcpServers": {
     "velva": {
       "type": "http",
-      "url": "https://velva.ai/mcp"
+      "url": "https://velva.ai/mcp/claude"
     }
   }
 }
