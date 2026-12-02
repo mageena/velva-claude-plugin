@@ -1,14 +1,27 @@
 {
   "name": "velva",
   "displayName": "Velva",
-  "version": "1.0.3",
-  "description": "Work with Velva projects, creative media and production workflows from Claude, with explicit credit limits.",
-  "author": { "name": "Velva Design Labs FZE LLC", "email": "support@velva.ai", "url": "https://velva.ai" },
-  "homepage": "https://velva.ai/docs/connector",
+  "version": "1.1.0",
+  "description": "Work with your Velva account from Claude: projects and boards, the Library, 3D previz takes, character rigs, jobs in the apps on your computer and social posts, each price quoted first.",
+  "author": {
+    "name": "Velva Design Labs FZE LLC",
+    "email": "support@velva.ai",
+    "url": "https://velva.ai"
+  },
+  "homepage": "https://velva.ai",
+  "repository": "https://github.com/mageena/velva-claude-plugin",
   "license": "MIT",
-  "keywords": ["film", "creative-production", "images", "video", "3d", "velva"],
+  "keywords": [
+    "film",
+    "creative-production",
+    "previz",
+    "3d",
+    "projects",
+    "library",
+    "velva"
+  ],
   "icon": "./icon.png",
-  "documentationUrl": "https://velva.ai/docs/connector",
+  "documentationUrl": "https://github.com/mageena/velva-claude-plugin/blob/main/velva/README.md",
   "supportUrl": "https://velva.ai/support",
   "privacyPolicyUrl": "https://velva.ai/privacy",
   "termsOfServiceUrl": "https://velva.ai/terms"

@@ -1,6 +1,6 @@
 {
   "name": "velva",
-  "description": "Velva creative-production tools for Claude, with live quotes and explicit credit limits.",
+  "description": "Velva for Claude: your projects, Library, 3D previz takes, rigs, app jobs and social posts, with live quotes and explicit credit limits.",
   "owner": {
     "name": "Velva Design Labs FZE LLC",
     "email": "support@velva.ai"
@@ -9,7 +9,7 @@
     {
       "name": "velva",
       "source": "./velva",
-      "description": "Work with Velva projects, creative media and production workflows from Claude, with explicit credit limits."
+      "description": "Work with your Velva account from Claude: projects and boards, the Library, 3D previz takes, character rigs, jobs in the apps on your computer and social posts, each price quoted first."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Velva plugins for Claude
 
-This marketplace contains the [Velva plugin](velva/README.md): one focused creative-production skill and a connection to Velva's hosted MCP server. A Velva account is required; metered operations use the account's credits after a live quote and spending authorization.
+This marketplace contains the [Velva plugin](velva/README.md): one focused skill and a connection to Velva's hosted MCP server for Claude, `https://velva.ai/mcp/claude`. It works with your Velva projects, Library, 3D previz takes, character rigs, app jobs and social posts. It does not generate pictures, clips, sounds or 3D models. A Velva account is required; paid work uses the account's credits after a live quote and your approval.
 
 ## Install
 
