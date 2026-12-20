@@ -1,6 +1,6 @@
 {
   "name": "velva",
-  "description": "Velva for Claude: your projects, Library, 3D previz takes, rigs, app jobs and social posts, with live quotes and explicit credit limits.",
+  "description": "Plan camera moves in 3D, find shots in your Velva Library and save project versions from Claude. Review the cost of a Previs take before it starts.",
   "owner": {
     "name": "Velva Design Labs FZE LLC",
     "email": "support@velva.ai"
@@ -9,7 +9,7 @@
     {
       "name": "velva",
       "source": "./velva",
-      "description": "Work with your Velva account from Claude: projects and boards, the Library, 3D previz takes, character rigs, jobs in the apps on your computer and social posts, each price quoted first."
+      "description": "Plan camera moves in 3D, find shots in your Velva Library and save project versions from Claude. Review the cost of a Previs take before it starts."
     }
   ]
 }
