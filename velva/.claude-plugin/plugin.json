@@ -1,8 +1,8 @@
 {
   "name": "velva",
   "displayName": "Velva",
-  "version": "1.1.2",
-  "description": "Work with your Velva account from Claude: projects and boards, the Library, 3D previz takes, character rigs, jobs in the apps on your computer and social posts, each price quoted first.",
+  "version": "1.1.3",
+  "description": "Plan camera moves in 3D, find shots in your Velva Library and save project versions from Claude. Review the cost of a Previs take before it starts.",
   "author": {
     "name": "Velva Design Labs FZE LLC",
     "email": "support@velva.ai",

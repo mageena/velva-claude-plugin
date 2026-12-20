@@ -1,27 +1,31 @@
 # Velva for Claude
 
-Find a project, review a shot or plan a change without leaving your conversation. Ask Claude to show the latest version of a project, find a reference in your Library or quote a Previs take.
+By **Velva Design Labs FZE LLC**
+
+Plan camera moves in 3D, find shots in your Velva Library and save project versions from Claude. Review the cost of a Previs take before it starts.
+
+Try asking “Find the sailboat references in my Library” or “Save this project as Before the camera move.”
 
 ## Connect your account
 
-Choose Velva in Claude and sign in through Velva’s consent screen. Review the permissions before allowing access. Keep sign-in details out of chat. You can revoke access in your Velva account at any time. Installing the plugin does not start a subscription or purchase credits.
+Choose **Add** on the Velva listing in Claude. Connect Velva and sign in through Velva’s consent screen. Review the permissions before allowing access. Keep sign-in details out of chat. You can revoke access in your Velva account at any time. Installing the plugin does not start a subscription or purchase credits.
 
 ## What you can do
 
 | Area | Examples |
 | --- | --- |
 | Account | Check your plan, remaining credits, spending or storage. |
-| Projects | Find, create, rename, save or restore projects and compare versions. |
+| Projects | Find, create, rename or restore a project. Save a named version. |
 | Boards | Inspect a workflow and its estimated cost. Board execution stays in Velva. |
-| Library | Find media, preview a still or clip poster, and import an approved reference. |
-| Previs | Quote a shot, review the resulting animation and request a change to an existing take. |
+| Library | Find media, preview a still or clip poster, and import a reference from a web address you approve. |
+| Previs | Quote a shot, check its progress and request a change to an existing take. |
 | Characters | Request a rig for a character already in your Library and 3D Scene project. |
 | Production apps | Work with connected apps through Velva Companion when available. |
 | Social accounts | Review ad results or explicitly approve a post using an existing Library item. |
 
 The Claude connection provides a limited set of Velva tools. It excludes the general AI image, video, audio and 3D model generation tools. For a Previs take, a language model writes a Three.js scene from your brief. Velva renders it and records a planning clip so you can review the subjects, motion, camera and timing. A revision can use the earlier take as its starting point.
 
-When available, app jobs run in a file you choose on your computer through Velva Companion. Supported apps include Blender, After Effects, Houdini and DaVinci Resolve.
+With the appropriate permissions, app jobs run in a file you choose on your computer through Velva Companion. Supported apps include Blender, After Effects, Houdini and DaVinci Resolve.
 
 ## Try a first shot
 
@@ -32,7 +36,7 @@ When available, app jobs run in a file you choose on your computer through Velva
 
 ## Credits and consent
 
-Paid work uses Velva credits. Claude should show the quote and wait for approval before starting a paid job. The request sets a maximum cost. If the service asks for another confirmation, review the amount before proceeding. Publishing or scheduling a post requires your explicit instruction.
+Paid work uses Velva credits. For a Previs take, review the quote and approve a maximum cost before work starts. Rigging and production app jobs also require a credit limit. If the service asks for another confirmation, review the amount before proceeding. Publishing or scheduling a post requires your explicit instruction.
 
 ## Data and support
 
