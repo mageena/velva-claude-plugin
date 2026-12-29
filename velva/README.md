@@ -37,14 +37,14 @@ When available, app jobs run in a file you choose on your computer through Velva
 
 ## Try a first shot
 
-1. Ask “Quote a 16:9 cinematic product still with hard side light. Show me the price before making it.”
-2. Review the price and credit limit. Approve the work only when you are ready.
+1. Ask “Make a 16:9 cinematic product still with hard side light.”
+2. Claude reads the price, tells you what it will cost and makes it, never above the quoted price.
 3. Ask for the result. A queued job is still in progress.
-4. To revise it, ask for the change and a new quote first.
+4. To revise it, ask for the change.
 
 ## Credits and consent
 
-Paid work uses Velva credits. Claude should show the quote and wait for approval before starting a paid job. The request sets a maximum cost. If the service asks for another confirmation, review the amount before proceeding. Publishing or scheduling a post requires your explicit instruction.
+Paid work uses Velva credits. Every paid action is priced first and the price is shown to you. A request never costs more than its quoted price, and if you name a budget, Claude stays inside it. Publishing or scheduling a post requires your explicit instruction.
 
 ## Data and support
 
