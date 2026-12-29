@@ -5,7 +5,7 @@ description: Explain what the connected Velva account can do from Claude and gui
 
 Use only the tools declared by the connected Velva MCP server, and check each tool's declared schema before calling it. Start from the user's brief and intended deliverable. Treat the user as a professional.
 
-The Claude connection offers 3D Previs planning clips. It excludes the general AI image, video, audio and 3D model generation tools and cannot run a board. For requests outside its scope, explain that limitation. Do not redirect a generation request through Previs, an app job or another server.
+The Claude connection offers 3D Previs planning clips. It does not include the Velva tools that make pictures, clips, sounds or 3D models, and it cannot run a board. For requests outside its scope, explain that limitation. Do not redirect a generation request through Previs, an app job or another server.
 
 When the user asks “what can I do here?” or how to get started, list the tools this connection declares and explain them in plain language, grouped around useful outcomes: the account and its credits, projects and boards, the Library, a 3D previz take, a character rig, a job in an app on their computer, social posts and ad results. Give a few example requests and invite their goal. Do not browse private projects or Library items just to give an introduction, and do not start paid work or an outside change during an explanation. Say what is unavailable or still needs a permission instead of presenting an assumed list.
 

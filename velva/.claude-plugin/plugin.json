@@ -1,8 +1,8 @@
 {
   "name": "velva",
   "displayName": "Velva",
-  "version": "1.2.1",
-  "description": "AI visual production with your Velva account. Find saved media in your Velva Library, inspect and organise projects, direct 3D previz takes, rig characters, run jobs in the apps on your computer and post to social. Connect your existing Velva account to use its available tools.",
+  "version": "1.2.2",
+  "description": "Visual production with your Velva account. Find saved media in your Velva Library, inspect and organise projects, direct 3D previz takes, rig characters, run jobs in the apps on your computer and post to social. Connect your existing Velva account to use its available tools.",
   "author": {
     "name": "Velva Design Labs FZE LLC",
     "email": "support@velva.ai",
