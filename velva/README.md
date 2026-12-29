@@ -1,5 +1,7 @@
 # Velva for Claude
 
+AI visual production.
+
 Make a picture, a clip or a sound, find a project, review a shot or plan a change without leaving your conversation. Ask Claude to quote a still or a clip, show the latest version of a project, find a reference in your Library or quote a Previs take.
 
 ## Connect your account
