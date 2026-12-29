@@ -19,7 +19,7 @@ Choose Velva in Claude and sign in through Velva’s consent screen. Review the 
 | Production apps | Work with connected apps through Velva Companion when available. |
 | Social accounts | Review ad results or explicitly approve a post using an existing Library item. |
 
-The Claude connection provides a limited set of Velva tools. It excludes the general AI image, video, audio and 3D model generation tools. For a Previs take, a language model writes a Three.js scene from your brief. Velva renders it and records a planning clip so you can review the subjects, motion, camera and timing. A revision can use the earlier take as its starting point.
+The Claude connection provides a limited set of Velva tools. It excludes the general image, video, audio and 3D model generation tools. For a Previs take, a language model writes a Three.js scene from your brief. Velva renders it and records a planning clip so you can review the subjects, motion, camera and timing. A revision can use the earlier take as its starting point.
 
 When available, app jobs run in a file you choose on your computer through Velva Companion. Supported apps include Blender, After Effects, Houdini and DaVinci Resolve.
 
