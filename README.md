@@ -1,8 +1,15 @@
-# Velva for Claude
+# Velva
 
-AI visual production.
+AI visual production. By Velva Design Labs FZE LLC.
 
-Velva connects Claude to your Velva account: create and edit images, generate video, audio and 3D assets, and work with your projects, production boards and media Library. Start with a question like “Which of my projects changed this week?” or “Quote a 16:9 product still with hard side light and show me the price first.”
+Create and edit images and generate video, audio and 3D assets with Velva. Find saved media in your Velva Library, inspect projects, browse supported generation options and follow jobs to completion. Connect your existing Velva account to use its available tools.
+
+- Create and edit images
+- Generate video, audio and 3D assets
+- Browse saved media in your Velva Library
+- Inspect projects and follow generation jobs
+
+Start with: “Help me create with Velva. Discover the available tools and use the tools appropriate to my request.”
 
 The Velva plugin includes one skill and one remote MCP connection. Select Velva in Claude, connect your account and review the permissions before allowing access. You can revoke access in Velva. Keep sign-in details out of chat.
 

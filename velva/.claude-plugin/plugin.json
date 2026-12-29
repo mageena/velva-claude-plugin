@@ -6,23 +6,11 @@
   "author": {
     "name": "Velva Design Labs FZE LLC",
     "email": "support@velva.ai",
-    "url": "https://velva.ai"
+    "url": "https://velva.ai/"
   },
-  "homepage": "https://velva.ai",
+  "homepage": "https://velva.ai/",
   "repository": "https://github.com/mageena/velva-claude-plugin",
   "license": "MIT",
-  "keywords": [
-    "film",
-    "creative-production",
-    "images",
-    "video",
-    "audio",
-    "3d",
-    "previz",
-    "projects",
-    "library",
-    "velva"
-  ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/mageena/velva-claude-plugin/blob/main/velva/README.md",
   "supportUrl": "https://velva.ai/support",

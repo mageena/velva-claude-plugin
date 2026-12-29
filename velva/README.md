@@ -1,8 +1,15 @@
-# Velva for Claude
+# Velva
 
-AI visual production.
+AI visual production. By Velva Design Labs FZE LLC.
 
-Make a picture, a clip or a sound, find a project, review a shot or plan a change without leaving your conversation. Ask Claude to quote a still or a clip, show the latest version of a project, find a reference in your Library or quote a Previs take.
+Create and edit images and generate video, audio and 3D assets with Velva. Find saved media in your Velva Library, inspect projects, browse supported generation options and follow jobs to completion. Connect your existing Velva account to use its available tools.
+
+- Create and edit images
+- Generate video, audio and 3D assets
+- Browse saved media in your Velva Library
+- Inspect projects and follow generation jobs
+
+Start with: “Help me create with Velva. Discover the available tools and use the tools appropriate to my request.”
 
 ## Connect your account
 
