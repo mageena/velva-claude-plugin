@@ -9,7 +9,8 @@
     {
       "name": "velva",
       "source": "./velva",
-      "description": "Create and edit images and generate video, audio and 3D assets with Velva. Find saved media in your Velva Library, inspect projects, browse supported generation options and follow jobs to completion. Connect your existing Velva account to use its available tools."
+      "description": "Create and edit images and generate video, audio and 3D assets with Velva. Find saved media in your Velva Library, inspect projects, browse supported generation options and follow jobs to completion. Connect your existing Velva account to use its available tools.",
+      "category": "Creativity"
     }
   ]
 }
