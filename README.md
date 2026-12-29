@@ -1,6 +1,6 @@
 # Velva for Claude
 
-Velva connects Claude to your creative projects, production boards and media library. For Previs, a language model writes a Three.js scene and Velva records a planning clip. Start with a question like “Which of my projects changed this week?” or “What would a six-second Previs take cost?”
+Velva connects Claude to your Velva account: create and edit images, generate video, audio and 3D assets, and work with your projects, production boards and media Library. Start with a question like “Which of my projects changed this week?” or “Quote a 16:9 product still with hard side light and show me the price first.”
 
 The Velva plugin includes one skill and one remote MCP connection. Select Velva in Claude, connect your account and review the permissions before allowing access. You can revoke access in Velva. Keep sign-in details out of chat.
 

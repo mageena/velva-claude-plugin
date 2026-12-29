@@ -1,6 +1,6 @@
 {
   "name": "velva",
-  "description": "Velva for Claude: your projects, Library, 3D previz takes, rigs, app jobs and social posts, with live quotes and explicit credit limits.",
+  "description": "Velva for Claude: create and edit images, generate video, audio and 3D assets, and work with your projects and Library, with live quotes and explicit credit limits.",
   "owner": {
     "name": "Velva Design Labs FZE LLC",
     "email": "support@velva.ai"
@@ -9,7 +9,7 @@
     {
       "name": "velva",
       "source": "./velva",
-      "description": "Work with your Velva account from Claude: projects and boards, the Library, 3D previz takes, character rigs, jobs in the apps on your computer and social posts, each price quoted first."
+      "description": "Create and edit images and generate video, audio and 3D assets with Velva. Find saved media in your Velva Library, inspect projects, browse supported generation options and follow jobs to completion. Connect your existing Velva account to use its available tools."
     }
   ]
 }
