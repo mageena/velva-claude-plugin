@@ -1,8 +1,8 @@
 {
   "name": "velva",
   "displayName": "Velva",
-  "version": "1.2.0",
-  "description": "Create and edit images and generate video, audio and 3D assets with Velva. Find saved media in your Velva Library, inspect projects, browse supported generation options and follow jobs to completion. Connect your existing Velva account to use its available tools.",
+  "version": "1.2.1",
+  "description": "AI visual production with your Velva account. Find saved media in your Velva Library, inspect and organise projects, direct 3D previz takes, rig characters, run jobs in the apps on your computer and post to social. Connect your existing Velva account to use its available tools.",
   "author": {
     "name": "Velva Design Labs FZE LLC",
     "email": "support@velva.ai",
