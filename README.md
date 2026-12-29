@@ -11,7 +11,7 @@ Create and edit images and generate video, audio and 3D assets with Velva. Find 
 
 Start with: “Help me create with Velva. Discover the available tools and use the tools appropriate to my request.”
 
-The Velva plugin includes one skill and one remote MCP connection. Select Velva in Claude, connect your account and review the permissions before allowing access. You can revoke access in Velva. Keep sign-in details out of chat.
+The Velva plugin includes one remote MCP connection. Select Velva in Claude, connect your account and review the permissions before allowing access. You can revoke access in Velva. Keep sign-in details out of chat.
 
 The plugin guide in the Velva folder covers supported tasks, credits, data handling and support. A Velva account is required. Paid work uses Velva credits. Installing the plugin does not purchase credits.
 

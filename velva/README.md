@@ -48,7 +48,7 @@ Paid work uses Velva credits. Every paid action is priced first and the price is
 
 ## Data and support
 
-The plugin includes one skill and a remote MCP connection to `https://velva.ai/mcp`. It has no local processing or storage of its own. Claude sends the selected task inputs to Velva. Depending on your permissions, results may include account information, project details, media, quotes and job status. Inputs can include names and media showing people.
+The plugin includes a remote MCP connection to `https://velva.ai/mcp`. It has no local processing or storage of its own. Claude sends the selected task inputs to Velva. Depending on your permissions, results may include account information, project details, media, quotes and job status. Inputs can include names and media showing people.
 
 Velva shares the inputs needed for a task with the relevant services. These can include generation, storage, stock search, the language model that directs a scene or app job, rigging services and connected social or ad accounts. Velva’s privacy policy covers retention of files, projects, connection records and billing records.
 
