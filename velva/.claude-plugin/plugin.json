@@ -11,6 +11,13 @@
   "homepage": "https://velva.ai",
   "repository": "https://github.com/mageena/velva-claude-plugin",
   "license": "MIT",
+  "keywords": [
+    "film",
+    "creative-production",
+    "projects",
+    "library",
+    "velva"
+  ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/mageena/velva-claude-plugin/blob/main/velva/README.md",
   "supportUrl": "https://velva.ai/support",

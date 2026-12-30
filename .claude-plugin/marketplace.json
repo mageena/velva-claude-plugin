@@ -9,8 +9,7 @@
     {
       "name": "velva",
       "source": "./velva",
-      "description": "Work with your Velva account from Claude: your plan and credits, projects and boards, the Library, stock references, social posts and ad results.",
-      "category": "Creativity"
+      "description": "Work with your Velva account from Claude: your plan and credits, projects and boards, the Library, stock references, social posts and ad results."
     }
   ]
 }
