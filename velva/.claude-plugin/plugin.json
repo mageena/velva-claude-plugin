@@ -1,8 +1,8 @@
 {
   "name": "velva",
   "displayName": "Velva",
-  "version": "1.2.2",
-  "description": "Work with your Velva account from Claude: projects and boards, the Library, 3D previz takes, character rigs, jobs in the apps on your computer and social posts, each price quoted first.",
+  "version": "1.3.0",
+  "description": "Work with your Velva account from Claude: your plan and credits, projects and boards, the Library, stock references, social posts and ad results.",
   "author": {
     "name": "Velva Design Labs FZE LLC",
     "email": "support@velva.ai",
